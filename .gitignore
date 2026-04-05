@@ -49,3 +49,13 @@ next-env.d.ts
 # database
 /prisma/dev.db
 /prisma/dev.db-journal
+logs.txt
+
+# claude code
+.claude/
+
+# playwright mcp
+.playwright-mcp/
+
+# screenshots
+gato_bengali_screenshot.png
